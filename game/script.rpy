@@ -8,6 +8,8 @@ define p = Character("")
 
 define c = Character("")
 
+define h = Character("")
+
 label start:
 
     # Muestra una imagen de fondo: Aquí se usa un marcador de posición por
@@ -26,15 +28,15 @@ label start:
 
 
     p   "Es tarde por la noche" #Crear un fondo pixel rojo, sobre una muralla y calle
-    p   "Las luces zumban. Hay poco gente. Voy con la mirada baja por no cruzar miradas con nadie"
+    p   "Las luces zumban. Hay poco gente. Voy con la mirada baja para no cruzar miradas con nadie"
     p   "Una figura se separa de la pared y extiende su mano"  # Mano extendiendose con un papel
     p   "Escucho su voz, pero no me atrevo a mirar"
 
-    c   "----^~@n# !%C\| T_$@) @$#$%O PARA @#$%(*"
+    c "----^~@n# !&C\\| T_$@) @$#$&O PARA @#$&(*"
 
 
-    P   "Tiene una sonrisa. Nose si es amable. No se que quiere"
-    c   "---- ^^^^@#$% )&^%"
+    p   "Tiene una sonrisa. Nose si es amable. No se que quiere"
+    c   "---- ^^^^@#$ )& v^"
 
     p   "Tomo el papel porqie es lo unico que puedo hacer."
     p   "El papel esta frio. Lo miro: manchas, lineas, algo que deberia ser texto."
@@ -46,19 +48,41 @@ label start:
 
     p   "No entiendo, que quieres"
     c   "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"
-    P   "Sigo sin entender dejame en paz"
+    p   "Sigo sin entender dejame en paz"
     c   "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"
-    P   "dejame..."
+    p   "dejame..."
     c   "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"
     p   "En..."
+    c  "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"
     p   "PAZ...."
     
+
+    #Corte con cambio de musica y esena podria poner un sonido de una mujer llorando y cambiar la esena de golpe
     p   "No logro enter que paso, solo avanze sin mirar atras"
     p   "Sentia su mirada en la espalda en cada momento"
-    #Podria crear una esena en donde se le de la opcion de mirar atras muchas veces, pero no lo hace
+    #Podria crear una esena en donde se le de la opcion de mirar atras y mostar algo osucro sin musica
 
     p   "El semaforo esta en rojo. No pasa ningun auto, pero espero igual. Siempre espero...."
+    p   "Un hombre alto, tan alto que no logro ver su cara."
+    p   "Si alzo mi mirada para arriba puede ser que lo mire"
+    p   "Pero no quiero, tengo miedo..., no quiero chocar la mirada con alguien, el solo echo de pensar en mirar a alguien a los ojos me aterra tanto como si me estuvieran matando"
+
+  
     
+    h   "—Q@* fr#o $a/e,"
+    p   "Quiero responder. De verdad quiero. Quiero lograr ser alguien normal por una vez. Pero nose que me dijo, a si que nose que contestar. Y mientras pienso en que decir, ya pasaron demasiados segundos"
+
+    h   "—0_3\|?"
+
+    p   "Las palabras me congelan el cuerpo, nose que hacer."
+    p   "El semáforo se pone en verde. No me muevo."
+    p   "Siempre fue así? Antes también me costaba, pero lograba atrapar una palabra, dos. Ahora las voces de los demás son sonidos sueltos que flotan."
+    p   "Cuándo dejé de entender a las personas? O siempre hablaron así y recién ahora me doy cuenta?"
+    p   "El semáforo vuelve a rojo."
+    p   "Cruzo igual."
+
+    #fin del semaforo
+
     # Finaliza el juego:
 
     return
