@@ -13,12 +13,7 @@ define h = Character("")
 define m = Character("")
 
 
-image bg callejon:
-    "bg calle.png"
-    xalign 0.5
-    yalign 0.5
 
-image bg callejon_full = Fixed(Solid("#000"), "g calle.png")
 
 label start:
 
@@ -36,7 +31,8 @@ label start:
 
     # Presenta las líneas del diálogo.
 
-    scene bg calle
+    scene bg_calle_ 
+    with fade
 
     p   "Es tarde por la noche" #Crear un fondo pixel rojo, sobre una muralla y calle
     p   "Las luces zumban. Hay poco gente. Voy con la mirada baja para no cruzar miradas con nadie"
@@ -49,7 +45,12 @@ label start:
     p   "Tiene una sonrisa. Nose si es amable. No se que quiere"
     c   "---- ^^^^@#$ )& v^"
 
-    p   "Tomo el papel porqie es lo unico que puedo hacer."
+    # sonido de papel y fondo del papel
+    scene bg_papel_ 
+    with dissolve
+       
+    p   "Veo un papel en mi vista"
+    p   "Tomo el papel porque es lo unico que puedo hacer."
     p   "El papel esta frio. Lo miro: manchas, lineas, algo que deberia ser texto."
     p   "No lo leo. No puedo. Lo guardo en el bolsillo sin mirarlo mas."
 
@@ -69,9 +70,11 @@ label start:
     
 
     #Corte con cambio de musica y esena podria poner un sonido de una mujer llorando y cambiar la esena de golpe
+
     p   "No logro enter que paso, solo avanze sin mirar atras"
     p   "Sentia su mirada en la espalda en cada momento"
     #Podria crear una esena en donde se le de la opcion de mirar atras y mostar algo osucro sin musica
+    scene bg_calle_ 
 
     p   "El semaforo esta en rojo. No pasa ningun auto, pero espero igual. Siempre espero...."
     p   "Un hombre alto, tan alto que no logro ver su cara."
