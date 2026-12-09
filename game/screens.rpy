@@ -349,6 +349,7 @@ style navigation_button_text:
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 
+
 screen main_menu():
 
     ## Esto asegura que cualquier otra pantalla de menú sea reemplazada.
@@ -403,6 +404,7 @@ style main_menu_title:
 
 style main_menu_version:
     properties gui.text_properties("version")
+
 
 
 ## Pantalla del menú del juego #################################################
