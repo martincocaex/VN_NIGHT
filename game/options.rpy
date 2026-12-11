@@ -38,7 +38,7 @@ define gui.about = _p("""
 ## Debe contener solo caracteres ASCII, sin espacios, dos puntos ni puntos y
 ## coma.
 
-define build.name = "VN_Proyecto1"
+define build.name = "Night"
 
 
 ## Sonidos y música ############################################################

@@ -306,7 +306,7 @@ screen navigation():
 
             textbutton _("Guardar") action ShowMenu("save")
 
-        textbutton _("Cargar") action ShowMenu("load")
+
 
         textbutton _("Ajustes") action ShowMenu("preferences")
 
@@ -318,7 +318,7 @@ screen navigation():
 
             textbutton _("Menú principal") action MainMenu()
 
-        textbutton _("Acerca de") action ShowMenu("about")
+
 
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
@@ -350,62 +350,56 @@ style navigation_button_text:
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 
 
-screen main_menu():
+transform parpadeo:
+    alpha 0.0
+    block:
+        choice:
+            pause 4.0
+        choice:
+            pause 6.5
+        alpha 0.18
+        pause 0.06
+        alpha 0.0
+        pause 0.08
+        alpha 0.10
+        pause 0.05
+        alpha 0.0
+        repeat
 
-    ## Esto asegura que cualquier otra pantalla de menú sea reemplazada.
+style susurro_boton_texto:
+    font "CormorantGaramond-Regular.ttf"
+    size 52
+    color "#555555"
+    hover_color "#eeeeee"
+
+screen main_menu():
     tag menu
 
-    add gui.main_menu_background
+    add Solid("#0c0c0c")
 
-    ## Este marco vacío oscurece el menú principal.
-    frame:
-        style "main_menu_frame"
+    # Título pequeño arriba a la derecha
+    text "[config.name!t]":
+        font "CormorantGaramond-Italic.ttf"
+        size 90
+        color "#8a8a8a"
+        xalign 1.0
+        yalign 0.0
+        xoffset -60
+        yoffset 50
 
-    ## La sentencia 'use' incluye otra pantalla dentro de esta. El contenido
-    ## real del menú principal está en la pantalla de navegación.
-    use navigation
+    # Menú abajo a la izquierda
+    vbox:
+        xpos 80
+        yalign 0.92
+        spacing 6
 
-    if gui.show_name:
+        textbutton _("Comenzar") action Start() text_style "susurro_boton_texto"
+        textbutton _("Cargar") action ShowMenu("load") text_style "susurro_boton_texto"
+        textbutton _("Ajustes") action ShowMenu("preferences") text_style "susurro_boton_texto"
+        textbutton _("Salir") action Quit(confirm=False) text_style "susurro_boton_texto"
 
-        vbox:
-            style "main_menu_vbox"
-
-            text "[config.name!t]":
-                style "main_menu_title"
-
-            text "[config.version]":
-                style "main_menu_version"
-
-
-style main_menu_frame is empty
-style main_menu_vbox is vbox
-style main_menu_text is gui_text
-style main_menu_title is main_menu_text
-style main_menu_version is main_menu_text
-
-style main_menu_frame:
-    xsize 420
-    yfill True
-
-    background "gui/overlay/main_menu.png"
-
-style main_menu_vbox:
-    xalign 1.0
-    xoffset -30
-    xmaximum 1200
-    yalign 1.0
-    yoffset -30
-
-style main_menu_text:
-    properties gui.text_properties("main_menu", accent=True)
-
-style main_menu_title:
-    properties gui.text_properties("title")
-
-style main_menu_version:
-    properties gui.text_properties("version")
-
-
+    # Destello blanco muy leve
+    add Solid("#ffffff") at parpadeo
 
 ## Pantalla del menú del juego #################################################
 ##
